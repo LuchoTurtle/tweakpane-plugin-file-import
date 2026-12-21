@@ -62,7 +62,7 @@
 		"@rollup/plugin-terser": "^1.0.0",
 		"rollup": "^4.59.0",
 		"rollup-plugin-cleanup": "3.2.1",
-		"sass": "^1.97.3",
+		"sass": "^2.1.0",
 		"typescript": "^6.0.3"
 	},
 	"peerDependencies": {
